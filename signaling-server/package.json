@@ -1,0 +1,15 @@
+{
+  "name": "grace-garden-tag-signaling",
+  "version": "1.4.0",
+  "private": true,
+  "type": "module",
+  "description": "Dependency-free WebSocket signaling for Grace Garden Tag Local Party rooms.",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test test/*.test.mjs",
+    "check:production": "node tools/check-signaling.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
